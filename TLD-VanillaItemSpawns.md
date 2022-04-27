@@ -1,5 +1,3 @@
-# TLD-VanillaItemSpawns
-
 ## LootTables
 GEAR_Water1000ml added to locked lockers
 
