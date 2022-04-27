@@ -1,8 +1,8 @@
-## TLD-VanillaItemSpawns
+# TLD-VanillaItemSpawns
 
-# LootTables
+## LootTables
 GEAR_Water1000ml added to locked lockers
 
-# LootTables
+## Gear-Spawns
 GEAR_KnifeScrapMetal placed near the crashed plane in MountainTownRegion
 
